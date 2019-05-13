@@ -1,4 +1,4 @@
-### springboot在hikari中配置
+### hikari在springboot中配置
 server.port=端口号
 ```
 spring.datasource.type=com.zaxxer.hikari.HikariDataSource
@@ -22,8 +22,9 @@ spring.datasource.hikari.max-lifetime=1800000
 #等待连接池分配连接的最大时长（毫秒），超过这个时长还没可用的连接则发生SQLException
 spring.datasource.hikari.connection-timeout=30000
 spring.datasource.hikari.connection-test-query=SELECT 1
-
+#mybatis xml配置文件位置
 mybatis.mapper-locations=classpath:mapper/**/*.xml
+#mybatis 实体位置
 mybatis.type-aliases-package=com.example.model
 mybatis.configuration.map-underscore-to-camel-case=true
 # mybatis mapper
