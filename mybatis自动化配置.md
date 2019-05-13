@@ -1,6 +1,8 @@
 具体地址xml地址：[generatorConfig.xml](https://github.com/Fei-chen6/springLearn/blob/master/generatorConfig.xml)
+<font size=2 face="黑体">color=#0099ff size=72 face="黑体"</font>
 需要的依赖
 ```xml
+
 <dependency>
 	<groupId>org.mybatis</groupId>
 	<artifactId>mybatis</artifactId>
@@ -40,6 +42,6 @@
 		</plugin>
 	</plugins>
 </build>
-```
+
 使用方法
 >` Run---Edit Configuration---Maven--Command line 加 mybatis-generator:generate -e  `
