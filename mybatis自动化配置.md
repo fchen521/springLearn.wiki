@@ -1,6 +1,6 @@
 具体地址xml地址：[generatorConfig.xml](https://github.com/Fei-chen6/springLearn/blob/master/generatorConfig.xml)
-<font size=2 face="黑体">color=#0099ff size=72 face="黑体"</font>
-需要的依赖
+
+#### 需要的依赖
 ```xml
 
 <dependency>
