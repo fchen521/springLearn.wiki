@@ -1,10 +1,10 @@
 ### springboot在hikari中配置
 server.port=端口号
 
-spring.datasource.type=com.zaxxer.hikari.HikariDataSource
-spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
-spring.datasource.url=jdbc:mysql://localhost:3306/test?useSSL=false
-spring.datasource.username=
+`spring.datasource.type=com.zaxxer.hikari.HikariDataSource`
+`spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver`
+* 1. spring.datasource.url=jdbc:mysql://localhost:3306/test?useSSL=false
+* 1. spring.datasource.username=
 spring.datasource.password=
 
 #池中维护的最小空闲连接数
