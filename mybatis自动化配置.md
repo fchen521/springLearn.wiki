@@ -2,7 +2,6 @@
 
 #### 需要的依赖
 ```xml
-
 <dependency>
 	<groupId>org.mybatis</groupId>
 	<artifactId>mybatis</artifactId>
@@ -42,6 +41,6 @@
 		</plugin>
 	</plugins>
 </build>
-
+```
 使用方法
-> Run---Edit Configuration---Maven--Command line 加 mybatis-generator:generate -e 
+> ` Run---Edit Configuration---Maven--Command line 加 mybatis-generator:generate -e `
