@@ -1,4 +1,4 @@
-`
+```
         //集合创建：
         Map<String, Map<String, String>> map = Maps.newHashMap();
         List<List<Map<String, String>>> list = Lists.newArrayList();
@@ -26,4 +26,4 @@
         int i = CharMatcher.is('b').indexIn("ababa");//第一次出现目标字符的位置 1
         int in = CharMatcher.is('b').lastIndexIn("ababa");//最后一次出现目标字符的位置 3
         String s1 = CharMatcher.anyOf("ab").removeFrom("ababac");//移除指定字符串c
-`
+```
