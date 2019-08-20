@@ -25,7 +25,7 @@
 
 ```
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <assembly>
     <!-- 可自定义，这里指定的是项目环境 -->
@@ -109,4 +109,4 @@
        </dependencySet>
     </dependencySets>
 </assembly>
-```xml
+```
